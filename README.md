@@ -1,0 +1,1 @@
+The following project is a Smart Home System designed in Python. Voice Input is done through the Python voice recognition library, whereas communication is established through the use of an MQTT Broker.
